@@ -309,6 +309,21 @@ header,.block,footer{border-top:1px solid #24304a;padding:clamp(45px,5vw,72px) 0
 @media(max-width:740px){nav{gap:14px;font-size:14px;height:68px}nav a:last-child{padding:6px 10px}.grid,.projects{grid-template-columns:1fr;gap:28px}.between{display:block}.credential figure,footer p{margin:20px 0}header{display:block;position:relative}header svg{position:absolute;right:0;top:20px;width:68px}header .tag{display:block;max-width:72%}h1{font-size:12vw;margin-top:26px}.bar span{display:none}.bar{font-size:14px}.panel{padding:32px 5%}.choice{gap:10px}.choice button{white-space:nowrap}.panel button{padding:8px 12px}.site{font-size:16px}.label{font-size:20px}#demo .action{font-size:3.2cqw;padding:2.2cqw 3cqw}#demo .copy small,#demo .brand{font-size:2.5cqw}#demo .brand b{font-size:4.2cqw}.note{padding:24px 5%}}
 @media(max-width:390px){nav{gap:10px;font-size:13px}.logo{font-size:23px}.label span{font-size:13px}}
 summary{cursor:pointer;font-weight:650}details{padding:16px 0;border-top:1px solid #94b2cb}output{margin-bottom:20px}.bar{position:sticky;top:0;background:#060914;z-index:3}.panel{scroll-margin-top:68px}.site .panel button{min-height:44px}
+.checkout{border-top:1px solid #8886;margin-top:28px;padding-top:30px}
+.checkout h3{margin:10px 0 18px}
+.checkout small{font-weight:650;color:var(--tone);letter-spacing:.02em}
+.checkout form:not([hidden]){display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:16px;align-items:end;margin-top:22px}
+.checkout select{display:block;width:100%;margin-top:6px;border-radius:6px;font-size:16px}
+.checkout label{font-size:14px;font-weight:650}
+.panel .primary,.panel [data-add]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.panel .primary{padding:12px 18px}
+.checkout dialog{background:var(--paper);color:var(--ink);border:none;width:min(460px,94vw);padding:26px;border-radius:14px}
+.checkout dialog::backdrop{background:#030816ba}
+.receipt p,.receipt hr{margin:15px 0}.receipt h3{font-size:30px}
+.receipt .controls{margin-bottom:0}
+.line{display:grid;grid-template-columns:1fr auto 52px;gap:10px;align-items:center;padding:12px 0;border-bottom:1px solid #8885}
+.line b{text-align:right}.line button{min-width:44px;padding:6px}.sum{font-weight:700;text-align:right;margin-top:18px}
+.panel button:hover{box-shadow:0 0 0 2px var(--paper),0 0 0 4px var(--ink)}
 </style></head>
 <body>
 <div id="home"><div class="wrap">
@@ -355,7 +370,7 @@ summary{cursor:pointer;font-weight:650}details{padding:16px 0;border-top:1px sol
 <path d="M128 126Q152 121 183 158Q216 119 237 126M140 141L183 170L225 141" fill="none" stroke="#ce7539" stroke-width="6"/>
 <path d="M92 191Q115 236 143 241" stroke="#ff9967" stroke-width="8" fill="none"/></g>
 <path fill="#b93618" d="M58 36Q62 73 93 76Q62 80 58 116Q54 80 23 76Q54 72 58 36M314 282Q317 310 340 312Q317 315 314 341Q310 315 288 312Q310 310 314 282"/>
-</svg><div class="copy"><small>Every day · 7 am – 3 pm</small><h2>Take it<br>sunny side.</h2><span class="action">Read the menu ↓</span></div></div>
+</svg><div class="copy"><small>Every day · 7 am – 3 pm</small><h2>Take it<br>sunny side.</h2><span class="action">Order pickup ↓</span></div></div>
 <div class="panel"><h3>From the kitchen</h3><p>Breakfast all day, with coffee roasted in the Valley.</p><div class="controls"><button>Breakfast</button><button>Lunch</button><button>Coffee</button></div><div class="result" aria-live="polite"></div></div>
 <div class="note"><strong>Walk in, grab a seat.</strong>Patio seating available · Ask us about today’s pastries.</div>
 </template>
@@ -376,7 +391,7 @@ summary{cursor:pointer;font-weight:650}details{padding:16px 0;border-top:1px sol
 <path d="M17 335L87 322L69 356L15 360Z" fill="#12161a"/><path d="M25 303L93 296L76 316L22 321Z" fill="#fff4c1"/>
 <path d="M577 257L602 255L606 281L579 281Z" fill="#a10c05"/>
 <g transform="translate(150 359)"><circle r="72" fill="#0a0b0e"/><circle r="48" fill="#191f23" stroke="#bbb" stroke-width="5"/><path transform="rotate(0)" d="M-6 0L-3 44H4L7 0Z" fill="#a4aaae"/><path transform="rotate(45)" d="M-6 0L-3 44H4L7 0Z" fill="#a4aaae"/><path transform="rotate(90)" d="M-6 0L-3 44H4L7 0Z" fill="#a4aaae"/><path transform="rotate(135)" d="M-6 0L-3 44H4L7 0Z" fill="#a4aaae"/><path transform="rotate(180)" d="M-6 0L-3 44H4L7 0Z" fill="#a4aaae"/><path transform="rotate(225)" d="M-6 0L-3 44H4L7 0Z" fill="#a4aaae"/><path transform="rotate(270)" d="M-6 0L-3 44H4L7 0Z" fill="#a4aaae"/><path transform="rotate(315)" d="M-6 0L-3 44H4L7 0Z" fill="#a4aaae"/><circle r="10" fill="#222"/></g><g transform="translate(511 341)"><circle r="72" fill="#0a0b0e"/><circle r="48" fill="#191f23" stroke="#bbb" stroke-width="5"/><path transform="rotate(0)" d="M-6 0L-3 44H4L7 0Z" fill="#a4aaae"/><path transform="rotate(45)" d="M-6 0L-3 44H4L7 0Z" fill="#a4aaae"/><path transform="rotate(90)" d="M-6 0L-3 44H4L7 0Z" fill="#a4aaae"/><path transform="rotate(135)" d="M-6 0L-3 44H4L7 0Z" fill="#a4aaae"/><path transform="rotate(180)" d="M-6 0L-3 44H4L7 0Z" fill="#a4aaae"/><path transform="rotate(225)" d="M-6 0L-3 44H4L7 0Z" fill="#a4aaae"/><path transform="rotate(270)" d="M-6 0L-3 44H4L7 0Z" fill="#a4aaae"/><path transform="rotate(315)" d="M-6 0L-3 44H4L7 0Z" fill="#a4aaae"/><circle r="10" fill="#222"/></g>
-</g></svg><div class="copy"><small>Paint / Body / Restoration</small><h2>BUILT TO<br>BE DRIVEN.</h2><span class="action">Choose a finish ↓</span></div></div>
+</g></svg><div class="copy"><small>Paint / Body / Restoration</small><h2>BUILT TO<br>BE DRIVEN.</h2><span class="action">Paint & booking ↓</span></div></div>
 <div class="panel"><h3>Paint studio</h3><p>Try a finish on the coupe above. On-screen colors are illustrative.</p><div class="controls"></div><output></output></div>
 <div class="note"><strong>Bring your build to the shop.</strong>For a restoration estimate, bring the year, make, model and photos of the areas you’d like repaired.</div>
 </template>
@@ -387,7 +402,7 @@ summary{cursor:pointer;font-weight:650}details{padding:16px 0;border-top:1px sol
 <path d="M166 340Q220 250 139 90M132 340Q106 264 49 222M166 293Q215 245 302 227" stroke="#9daca0" stroke-width="4" fill="none"/>
 <path d="M130 329Q8 288 26 211Q121 222 130 329M180 300Q206 206 306 213Q259 309 180 300" fill="#8e9b76"/>
 <g transform="translate(155 148)"><path transform="rotate(80) scale(1)" d="M0 0C-120-120 15-166 53-100Q74-55 0 0" fill="#da8796" stroke="#8b485b" stroke-width="1.2"/><path transform="rotate(140) scale(1)" d="M0 0C-120-120 15-166 53-100Q74-55 0 0" fill="#da8796" stroke="#8b485b" stroke-width="1.2"/><path transform="rotate(200) scale(1)" d="M0 0C-120-120 15-166 53-100Q74-55 0 0" fill="#da8796" stroke="#8b485b" stroke-width="1.2"/><path transform="rotate(260) scale(1)" d="M0 0C-120-120 15-166 53-100Q74-55 0 0" fill="#da8796" stroke="#8b485b" stroke-width="1.2"/><path transform="rotate(320) scale(1)" d="M0 0C-120-120 15-166 53-100Q74-55 0 0" fill="#da8796" stroke="#8b485b" stroke-width="1.2"/><path transform="rotate(380) scale(1)" d="M0 0C-120-120 15-166 53-100Q74-55 0 0" fill="#da8796" stroke="#8b485b" stroke-width="1.2"/><path transform="rotate(58) scale(0.73)" d="M0 0C-120-120 15-166 53-100Q74-55 0 0" fill="#f3b2b1" stroke="#8b485b" stroke-width="1.2"/><path transform="rotate(118) scale(0.73)" d="M0 0C-120-120 15-166 53-100Q74-55 0 0" fill="#f3b2b1" stroke="#8b485b" stroke-width="1.2"/><path transform="rotate(178) scale(0.73)" d="M0 0C-120-120 15-166 53-100Q74-55 0 0" fill="#f3b2b1" stroke="#8b485b" stroke-width="1.2"/><path transform="rotate(238) scale(0.73)" d="M0 0C-120-120 15-166 53-100Q74-55 0 0" fill="#f3b2b1" stroke="#8b485b" stroke-width="1.2"/><path transform="rotate(298) scale(0.73)" d="M0 0C-120-120 15-166 53-100Q74-55 0 0" fill="#f3b2b1" stroke="#8b485b" stroke-width="1.2"/><path transform="rotate(358) scale(0.73)" d="M0 0C-120-120 15-166 53-100Q74-55 0 0" fill="#f3b2b1" stroke="#8b485b" stroke-width="1.2"/><path transform="rotate(38) scale(0.48)" d="M0 0C-120-120 15-166 53-100Q74-55 0 0" fill="#ffd5b7" stroke="#8b485b" stroke-width="1.2"/><path transform="rotate(98) scale(0.48)" d="M0 0C-120-120 15-166 53-100Q74-55 0 0" fill="#ffd5b7" stroke="#8b485b" stroke-width="1.2"/><path transform="rotate(158) scale(0.48)" d="M0 0C-120-120 15-166 53-100Q74-55 0 0" fill="#ffd5b7" stroke="#8b485b" stroke-width="1.2"/><path transform="rotate(218) scale(0.48)" d="M0 0C-120-120 15-166 53-100Q74-55 0 0" fill="#ffd5b7" stroke="#8b485b" stroke-width="1.2"/><path transform="rotate(278) scale(0.48)" d="M0 0C-120-120 15-166 53-100Q74-55 0 0" fill="#ffd5b7" stroke="#8b485b" stroke-width="1.2"/><path transform="rotate(338) scale(0.48)" d="M0 0C-120-120 15-166 53-100Q74-55 0 0" fill="#ffd5b7" stroke="#8b485b" stroke-width="1.2"/><circle r="29" fill="#e2ad57"/><circle r="18" fill="#60342c"/></g>
-</svg><div class="copy"><small>One chair · One stylist</small><h2>A cut that<br>feels like<br><em>you.</em></h2><span class="action">Plan your visit ↗</span></div></div>
+</svg><div class="copy"><small>One chair · One stylist</small><h2>A cut that<br>feels like<br><em>you.</em></h2><span class="action">Book a visit ↓</span></div></div>
 <div class="panel"><h3>Plan your visit</h3><p>Select the services you’re interested in to estimate your time and total.</p>
 <div class="choice"><div><b>Signature cut</b><p>Wash, cut and style · 60 min</p></div><button data-price="70" data-time="60" aria-label="Signature cut, 70 dollars">+ $70</button></div>
 <div class="choice"><div><b>Color gloss</b><p>Refresh tone and shine · 45 min</p></div><button data-price="55" data-time="45" aria-label="Color gloss, 55 dollars">+ $55</button></div>
@@ -409,17 +424,17 @@ summary{cursor:pointer;font-weight:650}details{padding:16px 0;border-top:1px sol
 <path d="M562 316V377M537 346H588M757 315V381M720 347H795" stroke="#fff9e8" stroke-width="5"/>
 <path fill="#063663" d="M394 420L435 251L475 420M800 426L854 217L910 426"/>
 <path d="M522 115H699a18 18 0 1 0-18-18 M558 139H745a18 18 0 1 1-18 18" stroke="#fff" fill="none" stroke-width="8" stroke-linecap="round"/>
-</svg><div class="copy"><small>Residential HVAC</small><h2>Cool air.<br>Clear answers.</h2><span class="action">Check your area ↓</span></div></div>
+</svg><div class="copy"><small>Residential HVAC</small><h2>Cool air.<br>Clear answers.</h2><span class="action">Book service ↓</span></div></div>
 <div class="panel"><h3>Do we serve your area?</h3><label for="city">Choose your city to see local service options.</label><div class="controls"><select id="city"><option value="">Select a city</option><option>Glendale</option><option>Peoria</option><option>Surprise</option><option>Other</option></select></div><output></output>
 <details><summary>AC repairs</summary>We check the equipment, explain the fault and provide a written estimate before repairs.</details><details><summary>Seasonal maintenance</summary>Book a pre-summer check of airflow, filters and cooling performance.</details><details><summary>New systems</summary>Compare equipment options and installation costs for your home.</details></div>
 <div class="note"><strong>Service hours</strong>Monday through Saturday · 7 am to 6 pm</div>
 </template>
 <script>
 const designs=[
- ['sun','Sunday Club','Filter the breakfast, lunch and coffee menus.'],
- ['car','Apex Garage','Try four paint finishes on a custom coupe.'],
- ['iris','Iris Studio','Combine salon services to estimate time and cost.'],
- ['air','Ridge Air','Check service coverage by city and browse repairs.']
+ ['sun','Sunday Club','Build a pickup order and choose a time.'],
+ ['car','Apex Garage','Choose a paint finish and book a consultation.'],
+ ['iris','Iris Studio','Price your services and schedule a salon visit.'],
+ ['air','Ridge Air','Check coverage and schedule a service visit.']
 ]
 const home=document.querySelector('#home'),demo=document.querySelector('#demo'),gallery=document.querySelector('#gallery'),title=document.title
 for(const [id,name,desc] of designs){
@@ -438,7 +453,7 @@ function setup(id,root){
  [['Lemon ricotta pancakes','Blueberries, whipped butter, maple syrup',14],['Green chile scramble','Cheddar, roasted peppers, sourdough',13],['Honey granola','Greek yogurt, seasonal fruit',9]],
  [['Market club','Turkey, avocado, crispy bacon',15],['Tomato soup','Basil oil, toasted sourdough',8],['Chopped salad','Chickpeas, feta, lemon dressing',12]],
  [['Cold brew','Steeped overnight',5],['Cinnamon latte','Espresso, cinnamon, oat milk',6],['Drip coffee','House roast, bottomless',4]]]
- buttons.forEach((b,i)=>b.onclick=()=>{activate(buttons,b);root.querySelector('.result').innerHTML=menu[i].map(([item,desc,cost])=>'<div class="choice"><div><b>'+item+'</b><p>'+desc+'</p></div><b>$'+cost+'</b></div>').join('')})
+ buttons.forEach((b,i)=>b.onclick=()=>{activate(buttons,b);root.querySelector('.result').innerHTML=menu[i].map(([item,desc,cost])=>'<div class="choice"><div><b>'+item+'</b><p>'+desc+'</p></div><button data-add="'+cost+'" aria-label="Add '+item+' for $'+cost+'">+ $'+cost+'</button></div>').join('')})
  buttons[0].click()
  }else if(id==='car'){
  const box=root.querySelector('.controls')
@@ -460,6 +475,72 @@ function setup(id,root){
  city.onchange=()=>out.textContent=!city.value?'':city.value==='Other'?'Outside our regular area. Please confirm coverage before scheduling.':'We serve '+city.value+' for repairs, maintenance and installation.'
  }
 }
+function checkout(id,root){
+ const pickup=id==='sun',cart=new Map(),panel=root.querySelector('.panel')
+ const title={sun:'Pickup order',iris:'Salon appointment',car:'Shop consultation',air:'Service visit'}[id]
+ const services={air:['AC repair','Seasonal maintenance','New system consultation'],car:['Custom paint','Bodywork','Restoration']}[id]
+ const box=document.createElement('section')
+ box.className='checkout'
+ box.innerHTML='<small>Interactive demo · No real orders or bookings</small><h3>'+title+'</h3><div class="basket" aria-live="polite"></div><form>'+
+ (services?'<label>Service<select required>'+services.map(s=>'<option>'+s+'</option>').join('')+'</select></label>':'')+
+ '<label>Day<select required name="day"><option value="">Choose a day</option></select></label><label>Time · Arizona<select required name="slot"><option value="">Choose a time</option></select></label><button class="primary">Review '+(pickup?'order':'booking')+' →</button></form><dialog><div class="receipt"></div></dialog>'
+ panel.append(box)
+ const form=box.querySelector('form'),day=form.elements.day,slot=form.elements.slot,basket=box.querySelector('.basket'),dialog=box.querySelector('dialog'),receipt=box.querySelector('.receipt')
+ const now=new Date(),fmt=new Intl.DateTimeFormat('en-US',{timeZone:'America/Phoenix',weekday:'short',month:'short',day:'numeric'})
+ for(let i=1;day.length<8;i++){
+ const date=new Date(now.getTime()+86400000*i),label=fmt.format(date)
+ if(!pickup&&label.startsWith('Sun'))continue
+ day.add(new Option(label,label))
+ }
+ for(const t of pickup?['8:00 AM','9:30 AM','11:00 AM','12:30 PM','2:00 PM']:['9:00 AM','10:30 AM','12:00 PM','1:30 PM','2:30 PM'])slot.add(new Option(t,t))
+ day.onchange=()=>{slot.value=''}
+ const selected=()=>[...panel.querySelectorAll('[data-price][aria-pressed=true]')].map(b=>b.closest('.choice').querySelector('b').textContent)
+ const city=root.querySelector('#city')
+ const available=()=>city&&city.value&&city.value!=='Other'
+ const update=()=>{
+ let prompt=''
+ if(pickup){
+ basket.replaceChildren()
+ let total=0
+ for(const [name,line] of cart){
+ const row=document.createElement('div')
+ row.className='line'
+ row.innerHTML='<span>'+name+'</span><div><button aria-label="Remove one '+name+'">−</button> '+line.qty+' <button aria-label="Add one '+name+'">+</button></div><b>$'+line.cost*line.qty+'</b>'
+ row.querySelectorAll('button').forEach((b,i)=>b.onclick=()=>{line.qty+=i?1:-1;if(!line.qty)cart.delete(name);update();const index=[...cart.keys()].indexOf(name);if(index>=0)basket.querySelectorAll(".line")[index].querySelectorAll("button")[i].focus({preventScroll:true})})
+ basket.append(row);total+=line.cost*line.qty
+ }
+ if(!total)prompt='Add an item from the menu to start your order.'
+ else basket.insertAdjacentHTML('beforeend','<div class="sum">Subtotal · $'+total+'</div>')
+ }else if(id==='iris'&&!selected().length)prompt='Choose at least one service above to see appointment times.'
+ else if(id==='air'&&!available())prompt='Choose a city in our service area to see appointment times.'
+ if(prompt)basket.textContent=prompt
+ else if(!pickup)basket.textContent=id==='car'?'30 minutes · '+root.querySelector('output').textContent:id==='iris'?selected().join(' + '):city.value
+ form.hidden=!!prompt
+ }
+ root.querySelector('.controls')?.addEventListener('change',update)
+ panel.addEventListener('click',e=>{if(e.target.closest('[data-price],.car .controls button'))update()})
+ if(pickup)panel.querySelector('.result').onclick=e=>{
+ const b=e.target.closest('[data-add]');if(!b)return
+ const name=b.closest('.choice').querySelector('b').textContent
+ if(!cart.has(name))cart.set(name,{qty:0,cost:Number(b.dataset.add)})
+ cart.get(name).qty++;update()
+ b.textContent='Added ✓';setTimeout(()=>b.textContent='+ $'+b.dataset.add,850)
+ }
+ form.onsubmit=e=>{
+ e.preventDefault()
+ const lines=pickup?[...cart].map(([name,l])=>l.qty+' × '+name+' · $'+l.qty*l.cost).concat(basket.querySelector('.sum').textContent):[services?form.querySelector('select').value:'',basket.textContent,id==='iris'?root.querySelector('output').textContent:''].filter(Boolean)
+ dialog.setAttribute('aria-label',title+' demo')
+ receipt.innerHTML='<small>Demo only</small><h3>'+title+'</h3>'+lines.map(l=>'<p>'+l+'</p>').join('')+'<hr><b>'+day.value+' · '+slot.value+' AZ</b><p>No payment or personal details required.</p><div class="controls"><button>Edit</button><button class="primary">Confirm demo '+(pickup?'order':'booking')+'</button></div>'
+ receipt.querySelector('button').onclick=()=>dialog.close()
+ receipt.querySelector('.primary').onclick=()=>{
+ receipt.innerHTML='<small>'+title+'</small><h3>Demo complete</h3><p>'+day.value+' · '+slot.value+' AZ</p><p>This was a simulation. Nothing was sent, reserved or charged.</p><button class="primary">Start over</button>'
+ receipt.querySelector('button').onclick=()=>{dialog.close();route()}
+ receipt.querySelector('button').focus()
+ }
+ dialog.showModal()
+ }
+ update()
+}
 function route(){
  const selected=designs.find(d=>location.hash==='#sample-'+d[0])
  home.hidden=!!selected;demo.hidden=!selected;demo.replaceChildren()
@@ -471,6 +552,7 @@ function route(){
  const root=demo.lastChild
  root.append(document.getElementById(id).content.cloneNode(true))
  setup(id,root)
+ checkout(id,root)
  const label=root.querySelector('.action'),jump=document.createElement('button')
  jump.className='action';jump.textContent=label.textContent;label.replaceWith(jump)
  jump.onclick=()=>{const panel=root.querySelector('.panel');panel.tabIndex=-1;panel.focus({preventScroll:true});panel.scrollIntoView({block:'nearest'})}
