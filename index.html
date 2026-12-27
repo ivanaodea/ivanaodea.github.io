@@ -403,6 +403,44 @@ body{background:#f9fafc;color:#0d2042}
 .iris .hero-photo{left:5%;width:42%;top:15%;height:79%;border-radius:25cqw 25cqw 2px 2px}
 .credit{font-size:13px;padding:13px 6%;color:var(--ink)}
 @media(max-width:740px){#demo .car .copy small{font-size:2cqw}#demo .iris .copy{top:16cqw}#demo .iris .action{padding:0 0 1cqw}#demo .iris .copy h2{margin-bottom:2cqw}}
+body:has(.checkout dialog[open]){overflow:hidden}
+.checkout{background:color-mix(in srgb,var(--ink) 4%,var(--paper));border:1px solid #8885;border-radius:16px;padding:clamp(14px,3vw,32px)}
+.checkout>small{display:block;font:650 14px/1.5 DM;color:inherit;margin-bottom:14px}
+.checkout select{font-weight:450}
+.checkout .line{font-size:16px}
+.checkout form button.primary{border-radius:9px}
+.checkout dialog{--accent:#963618;color:#202630;background:#fff;width:min(890px,96vw);max-width:96vw;max-height:94dvh;padding:0;border-radius:18px;box-shadow:0 28px 100px #0004;overscroll-behavior:contain;font:15px/1.48 DM,Arial,sans-serif}
+.car dialog{--accent:#26272a}.iris dialog{--accent:#713d58}.air dialog{--accent:#0c549e}
+.receipt .warning{background:#fff2cb;color:#694700;padding:12px 16px;text-align:center;font-weight:700;font-size:14px;position:sticky;top:0;z-index:1}
+.receipt .top,.receipt .pair,.receipt .entry,.receipt .summaryhead{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.receipt .top{padding:14px 4%;border-bottom:1px solid #e1e4ea;font-size:20px;letter-spacing:-.04em}
+.receipt button{font:600 14px DM;min-height:40px;border:0;border-radius:9px;padding:8px 12px}
+.receipt .edit{text-decoration:underline;text-underline-offset:3px;color:var(--accent);padding:0}
+.receipt .exit{background:#f2f4f7;font-size:21px;line-height:1}
+.receipt .columns{display:grid;grid-template-columns:1.08fr 1fr}
+.receipt .info,.receipt .summary{padding:clamp(20px,3vw,34px)}
+.receipt .summary{background:#f6f7f9;border-left:1px solid #e0e5ea}
+.receipt h3{font:700 31px/1.1 DM;letter-spacing:-.05em;margin:9px 0 22px}
+.receipt h4{margin:0;font-size:18px;letter-spacing:-.03em}
+.receipt p{color:#596170;margin:4px 0 10px;font-size:14px}
+.receipt .eyebrow{color:var(--accent);font:bold 12px DM;letter-spacing:.09em;text-transform:uppercase}
+.receipt .schedule,.receipt .method{padding:16px;border:1px solid #d7dce3;border-radius:10px;margin:10px 0 20px}
+.receipt .schedule p{margin-bottom:0}
+.receipt .method{display:flex;align-items:center;gap:12px;background:#f9fafc}
+.receipt .method p{margin:0}
+.receipt .cardicon{background:var(--accent);color:white;display:grid;place-items:center;width:52px;height:34px;font-size:11px;letter-spacing:.08em;border-radius:6px}
+.receipt .entry{padding:17px 0;border-bottom:1px solid #dce0e6}
+.receipt .entry strong{margin-right:auto;font-weight:600}
+.receipt .qty{border:1px solid #d6dce5;border-radius:7px;min-width:29px;padding:4px;text-align:center;background:white;font-size:13px}
+.receipt .pair{margin:12px 0}
+.receipt .total{font-size:19px;font-weight:700;border-top:1px solid #ccd3dd;padding-top:15px}
+.receipt button.primary{background:var(--accent);color:white;display:block;width:100%;margin:22px 0 10px;min-height:50px;font-size:16px;border-radius:10px}
+.receipt button:hover{box-shadow:none;text-decoration:underline}
+.receipt button:focus-visible{outline:3px solid #2365df}
+.receipt .fine{text-align:center;font-size:13px}
+.receipt .done{max-width:490px;margin:auto;text-align:center;padding:35px 24px}
+.receipt .tick{display:inline-grid;place-items:center;background:#d9f5e5;color:#125638;border-radius:50%;width:54px;height:54px;font-size:27px;margin-bottom:12px}
+@media(max-width:680px){.receipt .columns{display:block}.receipt .summary{border:0;border-top:1px solid #e1e4ea}.receipt .info{padding-bottom:6px}.receipt .top{padding:8px 18px}.receipt .warning{font-size:13px;padding:10px}.receipt h3{margin:6px 0 14px;font-size:26px}.checkout .line{gap:5px;font-size:14px}.checkout .line button{min-width:34px;padding:4px}.checkout .line{grid-template-columns:1fr auto 40px}.receipt .method,.receipt .schedule{padding:11px;margin:7px 0 14px}}
 </style><link rel="stylesheet" href="./portfolio-photos.css"></head>
 <body>
 <div id="home"><div class="wrap">
@@ -509,9 +547,9 @@ function checkout(id,root){
  const services={air:['AC repair','Seasonal maintenance','New system consultation'],car:['Custom paint','Bodywork','Restoration']}[id]
  const box=document.createElement('section')
  box.className='checkout'
- box.innerHTML='<small>Interactive demo · No real orders or bookings</small><h3>'+title+'</h3><div class="basket" aria-live="polite"></div><form>'+
+ box.innerHTML='<small>Test only · You won’t be charged. No real orders or bookings.</small><h3>'+title+'</h3><div class="basket" aria-live="polite"></div><form>'+
  (services?'<label>Service<select required>'+services.map(s=>'<option>'+s+'</option>').join('')+'</select></label>':'')+
- '<label>Day<select required name="day"><option value="">Choose a day</option></select></label><label>Time · Arizona<select required name="slot"><option value="">Choose a time</option></select></label><button class="primary">Review '+(pickup?'order':'booking')+' →</button></form><dialog><div class="receipt"></div></dialog>'
+ '<label>Day<select required name="day"><option value="">Choose a day</option></select></label><label>Time · Arizona<select required name="slot"><option value="">Choose a time</option></select></label><button class="primary">Continue to checkout →</button></form><dialog><div class="receipt"></div></dialog>'
  panel.append(box)
  const form=box.querySelector('form'),day=form.elements.day,slot=form.elements.slot,basket=box.querySelector('.basket'),dialog=box.querySelector('dialog'),receipt=box.querySelector('.receipt')
  const now=new Date(),fmt=new Intl.DateTimeFormat('en-US',{timeZone:'America/Phoenix',weekday:'short',month:'short',day:'numeric'})
@@ -556,16 +594,53 @@ function checkout(id,root){
  }
  form.onsubmit=e=>{
  e.preventDefault()
- const lines=pickup?[...cart].map(([name,l])=>l.qty+' × '+name+' · $'+l.qty*l.cost).concat(basket.querySelector('.sum').textContent):[services?form.querySelector('select').value:'',basket.textContent,id==='iris'?root.querySelector('output').textContent:''].filter(Boolean)
- dialog.setAttribute('aria-label',title+' demo')
- receipt.innerHTML='<small>Demo only</small><h3>'+title+'</h3>'+lines.map(l=>'<p>'+l+'</p>').join('')+'<hr><b>'+day.value+' · '+slot.value+' AZ</b><p>No payment or personal details required.</p><div class="controls"><button>Edit</button><button class="primary">Confirm demo '+(pickup?'order':'booking')+'</button></div>'
- receipt.querySelector('button').onclick=()=>dialog.close()
+ const salon=id==='iris',priced=pickup||salon
+ const name=designs.find(d=>d[0]===id)[1],kind=pickup?'order':'booking'
+ const money=n=>'$'+n.toFixed(2)
+ const rows=pickup?[...cart].map(([item,l])=>[item,l.qty,l.cost]):salon?[...panel.querySelectorAll('[data-price][aria-pressed=true]')].map(b=>[b.closest('.choice').querySelector('b').textContent,1,Number(b.dataset.price)]):[[form.querySelector('select').value,1,0]]
+ const subtotal=rows.reduce((sum,[,qty,price])=>sum+price*qty,0)
+ const when=day.value+' · '+slot.value+' Arizona time'
+ const note=pickup?'Pick up at the café counter':salon?root.querySelector('output').textContent.split(' / ').pop()+' in the studio':basket.textContent
+ const banner='<div class="warning">Test checkout only · You won’t be charged</div>'
+ const line=(k,v)=>'<div class="pair"><span>'+k+'</span><b>'+v+'</b></div>'
+ const edit='<button class="edit">Edit</button>'
+ const amount=priced?money(subtotal):'Quote required'
+ dialog.setAttribute('aria-label',name+' test checkout')
+ receipt.innerHTML=banner+`
+ <div class="top"><b>${name}</b><button class="exit" aria-label="Close checkout">×</button></div>
+ <div class="columns">
+ <div class="info">
+ <div class="eyebrow">${pickup?'Pickup':'Appointment'} · Review & confirm</div>
+ <h3>Checkout</h3>
+ <div class="summaryhead"><h4>${title}</h4>${edit}</div>
+ <div class="schedule"><b>${when}</b><p>${note}</p></div>
+ <h4>Payment</h4>
+ <div class="method"><span class="cardicon">TEST</span><div><b>${priced?'Demo card •••• 4242':'No payment required'}</b><p>${priced?'Simulated payment only':'Pricing after consultation'}</p></div></div>
+ <p>This is a portfolio demo. No card details are needed, and no ${kind} will be sent.</p>
+ </div>
+ <div class="summary">
+ <div class="summaryhead"><h4>${pickup?'Order':'Booking'} summary</h4>${edit}</div>
+ ${rows.map(([label,qty,price])=>'<div class="entry"><span class="qty">'+qty+'</span><strong>'+label+'</strong>'+(priced?money(price*qty):'')+'</div>').join('')}
+ ${priced?line('Subtotal',amount)+line('Test total',amount):line('Service price',amount)}
+ <div class="pair total"><span>Due today</span><span>$0.00</span></div>
+ <button class="primary">Confirm test ${kind} →</button>
+ <p class="fine">No charge. No real ${pickup?'order':'appointment'}.</p>
+ </div></div>`
+ receipt.querySelector('.exit').onclick=()=>dialog.close()
+ receipt.querySelectorAll('.edit').forEach((b,i)=>b.onclick=()=>{
+ dialog.close()
+ const target=i===0?day:pickup?basket.querySelector('button'):salon?panel.querySelector('[data-price]'):id==='car'?panel.querySelector('.controls button'):form.querySelector('select')
+ target.focus({preventScroll:true});target.scrollIntoView({block:'center'})
+ })
  receipt.querySelector('.primary').onclick=()=>{
- receipt.innerHTML='<small>'+title+'</small><h3>Demo complete</h3><p>'+day.value+' · '+slot.value+' AZ</p><p>This was a simulation. Nothing was sent, reserved or charged.</p><button class="primary">Start over</button>'
- receipt.querySelector('button').onclick=()=>{dialog.close();route()}
- receipt.querySelector('button').focus()
+ receipt.innerHTML=banner+`<div class="done"><span class="tick">✓</span><h3>Test ${kind} complete</h3><b>${name}</b><p>${when}</p>
+ ${line('Amount charged','$0.00')}<p>Nothing was sent or reserved. You can try another ${kind} or return to the designs.</p>
+ <button class="primary">Start over</button><button class="edit">View all designs</button></div>`
+ receipt.querySelector('.primary').onclick=()=>{dialog.close();route()}
+ receipt.querySelector('.edit').onclick=()=>{dialog.close();location.hash='work'}
+ dialog.scrollTop=0;receipt.querySelector('.primary').focus({preventScroll:true})
  }
- dialog.showModal()
+ dialog.showModal();dialog.scrollTop=0
  }
  update()
 }
